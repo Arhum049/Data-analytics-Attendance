@@ -1,0 +1,394 @@
+Company Identity
+Name: Kanishka Software Private Limited.
+Positioning:Architects of Progress.
+
+Tagline: Where Innovation meets Excellence.
+
+Overview
+
+Innovative software company.
+
+Serves startups and enterprises.
+
+Trusted by 200+ organizations worldwide.
+
+
+Mission
+Transform the digital landscape.
+
+Build innovative software.
+
+Deliver reliable solutions.
+
+Be a trusted partner.
+
+Focus on excellence and learning.
+
+Ensure customer satisfaction.
+
+
+Vision
+Become a global leader.
+
+Drive industry transformation.
+
+Integrate software into daily life.
+
+Create positive social impact.
+
+
+Key Metrics
+Projects delivered: 200+.
+
+Team size: 50+.
+
+In-house products: 7+.
+
+Business hours saved: 85 lakh+.
+
+Customer retention: 95%.
+
+Certifications: ISO 27001, ISO 9001.
+
+
+Core Values
+Innovation and expertise.
+
+User-centric design.
+
+Quality assurance.
+
+Scalable systems.
+
+Future-ready architecture.
+
+Transparent delivery.
+
+Agile methodology.
+
+Client collaboration.
+
+
+Locations and Contact
+India HQ
+
+Skyline Status, 703–704.
+
+Mahatma Gandhi Road.
+
+Pant Nagar, Ghatkopar East.
+
+Mumbai – 400077.
+
+
+
+Services
+Custom Software Development
+Description
+Design and build custom software for businesses that have outgrown spreadsheets or off-the-shelf tools.
+Features
+Custom Web Applications: Secure, role-based platforms.
+Custom Mobile Applications: iOS and Android apps for connected teams.
+Internal Business Software: Organized workflows for operations/HR/Admin.
+Workflow Automation: Remove repetitive tasks and errors.
+System Integrations: Connect multiple tools into one smooth workflow.
+
+Web Application Development
+Description
+Scalable web apps built for performance and growth.
+Features
+Responsive Design: Works on all devices.
+Cloud-Native: Built for AWS/Azure/Google Cloud.
+SaaS Development: Multi-tenant architecture.
+
+Mobile Application Development
+Description
+Native and cross-platform mobile solutions.
+Features
+Flutter & React Native: Cost-effective cross-platform apps.
+Native iOS/Android: High-performance specific apps.
+
+Cloud Solutions
+Description
+Scalable cloud infrastructure and migration services.
+Features
+Cloud Migration: Move legacy systems to the cloud.
+Cloud Architecture: Secure and scalable design.
+
+Software Consulting
+Description
+Strategic guidance to plan software improvements before investing.
+Features
+Software Strategy: Plan with business outcomes in mind.
+Digital Transformation: Modernize operations and processes.
+System Assessment: Audit existing tools to fix or replace them.
+tech Roadmap: Long-term planning for 1-3 years.
+
+Global Software Outsourcing
+Description
+Dedicated development teams to build, maintain, or scale software.
+Features
+Dedicated Teams: Long-term focused developers.
+Project-Based: Outcome-oriented delivery.
+Staff Augmentation: Extra hands for your existing team.
+Product Development Outsourcing: Assessment to launch for startups.
+
+Data Analytics & BI
+Description
+Turn data into clear decision-support reports.
+Features
+Business Intelligence: Visual dashboards for leaders.
+Data Integration: Unified view from multiple sources.
+Performance Tracking: clear KPIs and metrics.
+
+Management & Support Services
+Description
+Keep software running smoothly and securely.
+Features
+Preventive Maintenance: Fix issues before they break.
+Security Audits: Regular checks for vulnerabilities.
+Performance Optimization: Keep systems fast.
+L1/L2/L3 Support: Tiered support for issues.
+
+
+Products :
+
+EntryIQ – Visitor Management System
+Description
+Paperless visitor management.
+Target Industries
+Corporates.
+Education.
+Manufacturing.
+Hospitals.
+Labs.
+Co-working spaces.
+Features
+Contactless check-in.
+Pre-registration portal.
+Real-time verification.
+Host notifications.
+ISO and GDPR reports.
+Attendance integration.
+Brand customization.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+FoodiSoft – Cafeteria Management System
+Description
+Digital cafeteria platform.
+Target Industries
+Corporates.
+IT parks.
+Manufacturing.
+Education.
+Hospitals.
+Features
+App, kiosk, QR ordering.
+POS integration.
+Waste analytics.
+Multi-tenant setup.
+Loyalty programs.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+Our Attendance – Attendance Management System
+Description
+Mobile-first workforce tracking.
+Target Industries
+Corporates.
+Hybrid teams.
+Remote teams.
+Education.
+Healthcare.
+Government.
+Retail.
+Logistics.
+Features
+GPS attendance.
+Geo-fencing.
+Selfie verification.
+Leave management.
+Dashboards.
+Role-based access.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+Qualus – Audit Compliance Management System
+Description
+Digital audit automation.
+Target Industries
+BFSI.
+Hospitals.
+Hospitality.
+Manufacturing.
+Retail.
+Logistics.
+IT and SaaS.
+Features
+Digital checklists.
+Mobile audits.
+Offline mode.
+Real-time alerts.
+CAPA management.
+Compliance scoring.
+ISO readiness.
+OSHA readiness.
+FSSAI readiness.
+RBI readiness.
+HIPAA readiness.
+Plans
+Basic.
+Professional.
+Enterprise.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+Spacebee – Meeting Room Management System
+Description
+Meeting room booking platform.
+Target Industries
+Corporates.
+Admin teams.
+Facility teams.
+HR teams.
+Co-working spaces.
+Features
+Multi-location support.
+Live availability.
+Conflict detection.
+Role-based access.
+Analytics dashboard.
+Custom UI.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+QuickRetail – Retail Management System
+Description
+Track, control, and grow retail business in real-time. Centralized system for stock, sales, and accounts.
+Target Industries
+Retail stores.
+Supermarkets.
+Chain stores.
+Features
+Smart POS: Fast billing with/without internet.
+Inventory Management: Real-time stock tracking.
+Financial Clarity: P&L, Cash Flow, Balance Sheet.
+Role-Based Access: Control what staff can see.
+No cards required for trial.
+30-day free trial available.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+SyncAsset – Asset Management System
+Description
+Centralized system to manage the complete lifecycle of physical and digital assets.
+Target Industries
+Banks & NBFCs.
+Hospitals & Labs (Medical equipment).
+Manufacturing Plants.
+Educational Institutes.
+IT & Tech Companies.
+Facility Management.
+Features
+QR/Barcode Tagging: Instant identification.
+Real-time Location: Track movement across departments.
+Automated Depreciation: Financial lifecycle tracking.
+Maintenance Alerts: AMC renewal and service reminders.
+Audit Management: Digital audit trails.
+Demo Contact
++91 91678 33457.
+sales@ksoftpl.com.
+
+
+AI Automation – Workflow Automation Solutions
+Description
+Pre-built AI workflows to automate repetitive tasks and business processes.
+Target Industries
+Startups.
+Sales Teams.
+Customer Support Teams.
+Marketing Agencies.
+Features
+AI Calling Agent: Answers calls, books appointments.
+WhatsApp Bot: Personal assistant, calendar integration.
+AI Avatar Hub: Interactive human-like avatars.
+Customer Support Bot: Email/Jira integration.
+Social Media Bot: Content generation and scheduling.
+AI Report Generator: Summarize docs and meetings.
+Implementation
+We configure everything. No coding required from client.
+Results
+Saves 15-20 hours per week on average.
+Demo Contact
+Book a free 30-minute demo on website.
+
+
+Industries Served
+BFSI for compliance and asset tracking.
+Healthcare for attendance, visitors, and equipment tracking.
+Education for attendance, cafeteria, and assets.
+Manufacturing and logistics for audits, tracking, and asset maintenance.
+Hospitality and retail for visitor, room systems, and POS.
+
+
+Technology Stack
+Languages
+Java.
+Python.
+.NET.
+Node.js.
+Frameworks
+React.
+Angular.
+Spring.
+Django.
+Flutter.
+React Native.
+Cloud
+AWS.
+Azure.
+Google Cloud.
+Integrations
+SAP.
+Oracle.
+Zoho.
+REST APIs.
+
+
+Partnerships and Certifications
+ISO 27001 certified.
+ISO 9001 certified.
+Cloud partnerships: AWS, Microsoft, Google, Zoho, Shopify Partner.
+Recognized by Startup India (DPIIT).
+
+
+Testimonials
+Audit effort reduced by 60% (Hospital group).
+Front desk efficiency doubled (IT park).
+Saved 15% on hardware procurement (SyncAsset).
+Payroll processing time cut by 40% (Our Attendance).
+ROI increased by 40% using Analytics.
+
+
+Contact: 
+Phone Numbers
+Sales: +91-9967226700
+Support: +91-8433839123
+HR: +91-8657547075
+Email Addresses
+sales@ksoftpl.com
+hr@ksoftpl.com
+support@ksoftpl.com
